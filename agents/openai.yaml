@@ -1,0 +1,6 @@
+interface:
+  display_name: "Industry Research"
+  short_description: "快速生成证据驱动、面向决策的行业研究报告"
+  default_prompt: "使用 $industry-research 研究一个行业，并选择合适的 Quick、Standard 或 Deep 模式。"
+
+
