@@ -1,0 +1,7 @@
+interface:
+  display_name: "Company & Industry Research"
+  short_description: "One-shot company, industry, model, and valuation coverage"
+  default_prompt: "Use $company-industry-research to produce Standard-mode coverage of a company and its industry outlook."
+policy:
+  allow_implicit_invocation: true
+
